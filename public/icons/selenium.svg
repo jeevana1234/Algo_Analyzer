@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Selenium WebDriver icon</title>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76d040" />
+      <stop offset="100%" stop-color="#3b8d1b" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#grad)" />
+  <path d="M20 42c2.4 2.1 5.2 3.2 8.3 3.2 3.7 0 5.7-1.5 5.7-3.8 0-2-1.2-3-5.3-3.9-6-1.4-8.7-3.4-8.7-7.6 0-4.5 3.6-7.7 9-7.7 2.9 0 5.7.9 8.2 2.7l-2.3 4c-2.1-1.6-4.3-2.4-6-2.4-3.1 0-4.8 1.4-4.8 3.4 0 1.9 1.4 2.9 5.9 3.9 5.7 1.4 8.2 3.7 8.2 7.7 0 4.9-3.8 8-9.8 8-3.7 0-7.1-1.2-9.9-3.4L20 42z" fill="#fff" />
+  <circle cx="44" cy="20" r="7" stroke="#fff" stroke-width="4" fill="none" />
+  <path d="M44 14v6l4 2" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

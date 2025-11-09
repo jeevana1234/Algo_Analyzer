@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Node.js icon</title>
+  <polygon points="32 4 6 18 6 46 32 60 58 46 58 18" fill="#83cd29" />
+  <path d="M26 20h12l-1 18-5 2-5-2z" fill="#fff" opacity="0.9" />
+  <path d="M36 24l6 3-1 12-5 3" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+</svg>

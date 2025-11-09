@@ -1,11 +1,32 @@
 
-## About the App
+## Jeevana Priya Maddela – Portfolio Reel Prototype
 
-Algo Visualizer is a tool for visualizing Fundamental Algorithms in Sorting, Searching, and Path Finding. This involves comparison between different algorithms and visulization of how each of them works. You can compare the algorithms' speed or how one is better than others. There are cool animations for visualizing algorithms. You can customize each of the visualizers' settings and inputs according to your preferences. Input some data, visualize how it works, and analyze base on the results.
+This repository now hosts a Svelte-based storyboard and design guide for producing a 30–45 second portfolio video. It mirrors the structure of the reference reel while tailoring the content for Jeevana Priya Maddela, a fresher automation test engineer with experience at Accenture.
 
-## Local usage
+### What’s inside
 
-1. Clone this project: ```git clone this page url```
-2. Run locally: ```npm run dev```
+- A cinematic landing panel introducing the name, role, and timing cues.
+- Sections for skills, project highlights, value proposition, and closing call to action.
+- Modern neon-dark styling with custom SVG tech icons.
+- Production notes covering colour palette, typography, transitions, and royalty-free music selection.
 
-Here is the link of the website: https://algo-analyzerv2.netlify.app/
+### Running locally
+
+```bash
+npm install
+npm run dev
+```
+
+Visit `http://localhost:5000` to interact with the storyboard.
+
+### Building for production
+
+```bash
+npm run build
+```
+
+The compiled assets are output to `public/build`.
+
+### Next steps for the video
+
+Use the on-screen cues and timing grid to script motion graphics in your preferred video editor (After Effects, Premiere Pro, DaVinci Resolve, etc.). Pair the visuals with the suggested background track “Corporate Tech Pulse” by StudioSonic (Pixabay ID: 131638) at low volume for a polished finish.

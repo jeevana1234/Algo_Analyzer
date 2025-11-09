@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Express.js icon</title>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="#242424" />
+  <path d="M20 24c0-6 4-10 10-10s10 4 10 10-4 10-10 10-10-4-10-10zm16 0c0-3-2-6-6-6s-6 3-6 6 2 6 6 6 6-3 6-6zm2 16l8-12 8 12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

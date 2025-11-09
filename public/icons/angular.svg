@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Angular icon</title>
+  <polygon points="32 4 6 14 10 50 32 60 54 50 58 14" fill="#dd0031" />
+  <polygon points="32 10 14 16 17 46 32 52" fill="#fff" opacity="0.9" />
+  <path d="M32 20l8 20h-4l-1.6-4h-5l-1.6 4h-4l8.2-20h0z" fill="#dd0031" />
+</svg>

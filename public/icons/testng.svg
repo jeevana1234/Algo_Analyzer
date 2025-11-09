@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>TestNG icon</title>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#f05a28" />
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 20h24" />
+    <path d="M20 32h24" />
+    <path d="M20 44h24" />
+  </g>
+  <path d="M18 24c6 0 10 4 10 10s-4 10-10 10" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" />
+</svg>
